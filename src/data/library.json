@@ -1,0 +1,157 @@
+[
+  {
+    "id": "heart-sutra",
+    "title": "般若波羅蜜多心經",
+    "author": "唐・玄奘 譯",
+    "category": "經典原文",
+    "tradition": "大乘・般若",
+    "language": "繁體中文",
+    "summary": "二百六十字濃縮般若空義，從五蘊皆空到心無罣礙。本 App 已內建全文與三層次導讀。",
+    "themes": ["空性", "五蘊", "般若"],
+    "concepts": ["emptiness", "five-aggregates", "four-noble-truths"],
+    "builtIn": true
+  },
+  {
+    "id": "samdhinirmocana-lecture",
+    "title": "解深密經講義",
+    "author": "中道佛學會・如源",
+    "category": "講記",
+    "tradition": "大乘・唯識",
+    "language": "繁體中文",
+    "summary": "介紹最早的唯識經典《解深密經》：三時教判（有、空、中道）、阿賴耶（阿陀那）識、三性三無性，說明禪觀如何導出唯心思想。",
+    "themes": ["唯識", "阿賴耶識", "三性三無性", "判教"],
+    "concepts": ["consciousness-only"]
+  },
+  {
+    "id": "lankavatara-intro",
+    "title": "楞伽經導讀（一）",
+    "author": "講者未載明",
+    "category": "講記",
+    "tradition": "大乘・如來藏／唯識",
+    "language": "簡體中文",
+    "summary": "說明《楞伽經》與禪宗（楞伽師）、淨土宗的淵源，並從判教角度談為何要學習楞伽：不同根器需要不同的名言系統。",
+    "themes": ["楞伽經", "禪宗", "判教"],
+    "concepts": ["consciousness-only", "buddha-nature"]
+  },
+  {
+    "id": "shurangama-overview",
+    "title": "楞嚴經大意",
+    "author": "講者未載明",
+    "category": "講記",
+    "tradition": "大乘・漢傳",
+    "language": "繁體中文",
+    "summary": "概述《楞嚴經》在漢傳佛教的地位、歷代註疏、真偽爭議與譯經背景，並整理前半部當機開悟、後半部修證次第的結構。",
+    "themes": ["楞嚴經", "修證", "禪宗"],
+    "concepts": ["buddha-nature"]
+  },
+  {
+    "id": "shurangama-lecture",
+    "title": "楞嚴經講記（要義一）",
+    "author": "講者未載明",
+    "category": "講記",
+    "tradition": "大乘・漢傳",
+    "language": "繁體中文",
+    "summary": "以「首楞嚴王三昧」為主軸的要義講記：修習目的在於臨終正念、三昧的三大特色、辨別「跟著感覺走」的顛倒想，以及何謂真實功德。",
+    "themes": ["首楞嚴三昧", "正念", "功德"],
+    "concepts": ["buddha-nature"]
+  },
+  {
+    "id": "shurangama-samadhi-paper",
+    "title": "首楞嚴三昧與佛性",
+    "author": "釋證真（臺大佛學研究第三十一期）",
+    "category": "學術論文",
+    "tradition": "大乘・學術研究",
+    "language": "繁體中文",
+    "summary": "以《佛說首楞嚴三昧經》與《大般涅槃經》為據，探討首楞嚴三昧的內涵、與佛性的關聯，以及三昧開發佛性的程度與修行意義。",
+    "themes": ["首楞嚴三昧", "佛性", "涅槃經"],
+    "concepts": ["buddha-nature"]
+  },
+  {
+    "id": "nianfo-deep-entry",
+    "title": "念佛一門深入",
+    "author": "淨土宗（慧淨法師系統）",
+    "category": "講記",
+    "tradition": "大乘・淨土",
+    "language": "繁體中文",
+    "summary": "依善導大師思想闡述稱名念佛為往生正因：正行與雜行之辨、淨土門與聖道門、自力與他力，勸人專修念佛。",
+    "themes": ["淨土", "稱名念佛", "他力"],
+    "concepts": ["pure-land"]
+  },
+  {
+    "id": "amitabha-practice",
+    "title": "阿彌陀佛的修法",
+    "author": "慈誠羅珠堪布 講解",
+    "category": "講記",
+    "tradition": "藏傳・淨土",
+    "language": "簡體中文",
+    "summary": "從藏傳佛教角度講解阿彌陀佛修法的緣由與次第，強調臨終與中陰的發願、往生淨土的四個因（觀想、積資、發心、發願）。",
+    "themes": ["阿彌陀佛", "發願", "臨終"],
+    "concepts": ["pure-land"]
+  },
+  {
+    "id": "manjushri-nama",
+    "title": "聖妙吉祥真實名經",
+    "author": "經典偈頌",
+    "category": "經典原文",
+    "tradition": "金剛乘",
+    "language": "簡體中文",
+    "summary": "讚頌文殊菩薩（妙吉祥）智慧身的偈頌體經典，以眾多名號描述智慧與方便的種種面向，常用於持誦。",
+    "themes": ["文殊", "智慧", "持誦"],
+    "concepts": ["emptiness"]
+  },
+  {
+    "id": "lamrim-ritual",
+    "title": "菩提道次第修行儀軌廣沐浴法",
+    "author": "藏傳儀軌",
+    "category": "儀軌",
+    "tradition": "藏傳・格魯",
+    "language": "簡體中文",
+    "summary": "菩提道次第前行儀軌：皈依發心、加持地基、迎請、供養與祈請等步驟，為每日修持的結構化範本。",
+    "themes": ["菩提道次第", "皈依", "發心", "儀軌"],
+    "concepts": ["four-noble-truths", "eightfold-path"]
+  },
+  {
+    "id": "introducing-mindfulness",
+    "title": "Introducing Mindfulness: Buddhist Background and Practical Exercises",
+    "author": "Bhikkhu Anālayo",
+    "category": "學術專書",
+    "tradition": "早期佛教・正念",
+    "language": "English",
+    "summary": "從早期佛典出發介紹正念的多重面向，並提供飲食、身體、死亡、四念處等實際練習，連結理解與實修。",
+    "themes": ["正念", "四念處", "日常練習"],
+    "concepts": ["four-foundations", "five-aggregates", "eightfold-path"]
+  },
+  {
+    "id": "guide-buddhist-counseling",
+    "title": "The Guide to Buddhist Counseling",
+    "author": "Kin Cheung (George) Lee",
+    "category": "學術專書",
+    "tradition": "佛學心理學・諮商",
+    "language": "English",
+    "summary": "以早期佛教為理論基礎建立佛學諮商模式：Note（覺察）、Know（了知）、Choose（選擇）三階段介入、個案概念化、評估與倫理。",
+    "themes": ["佛學諮商", "四聖諦", "介入模式"],
+    "concepts": ["four-noble-truths", "dependent-origination", "five-precepts"]
+  },
+  {
+    "id": "buddhist-psychotherapy-jeon",
+    "title": "Buddhist Psychotherapy: Wisdom from Early Buddhist Teaching",
+    "author": "Hyunsoo Jeon",
+    "category": "學術專書",
+    "tradition": "佛學心理學・精神醫學",
+    "language": "English",
+    "summary": "韓國精神科醫師結合早期佛教教理與臨床經驗，探討苦、渴愛、無我與正念在心理治療中的應用。",
+    "themes": ["心理治療", "早期佛教", "自我慈悲"],
+    "concepts": ["five-aggregates", "four-noble-truths"]
+  },
+  {
+    "id": "buddhist-psychotherapy-iabu",
+    "title": "Buddhist Psychotherapy（IABU 2012 論文集）",
+    "author": "International Association of Buddhist Universities",
+    "category": "論文集",
+    "tradition": "佛學心理學・學術研究",
+    "language": "English",
+    "summary": "第二屆國際佛教大學協會會議論文集，涵蓋正念療法、情緒處理、無常與心理健康等主題的跨領域研究。",
+    "themes": ["心理治療", "正念療法", "情緒"],
+    "concepts": ["three-marks", "four-foundations"]
+  }
+]
