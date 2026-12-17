@@ -38,6 +38,7 @@ export const emptyEntry = (date) => ({
   answers: [], // { prompt, answer }
   insight: '', // 今日覺察（自由書寫）
   rituals: { morning: false, evening: false, chanting: false },
+  recitation: 0, // 持咒／念佛次數
   precepts: {}, // [index]: 'good' | 'notice'
   custom: {}, // [customItemId]: boolean
   updatedAt: null,
@@ -77,6 +78,7 @@ export const isEntryMeaningful = (e) =>
     e.answers?.some((a) => a.answer?.trim()) ||
     e.insight?.trim() ||
     Object.values(e.rituals || {}).some(Boolean) ||
+    e.recitation > 0 ||
     Object.keys(e.precepts || {}).length ||
     Object.values(e.custom || {}).some(Boolean)
   );

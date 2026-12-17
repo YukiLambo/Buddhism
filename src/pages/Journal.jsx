@@ -58,7 +58,7 @@ function JournalForm({ date, setDate, incoming }) {
   const dayPrompt = allPrompts[fromKey(date).getDate() % allPrompts.length];
 
   const score = useMemo(() => {
-    const merit = draft.merits.tags.length + Object.values(draft.rituals).filter(Boolean).length + Object.values(draft.precepts).filter((v) => v === 'good').length;
+    const merit = Math.floor((draft.recitation || 0) / 108) + draft.merits.tags.length + Object.values(draft.rituals).filter(Boolean).length + Object.values(draft.precepts).filter((v) => v === 'good').length;
     const aware = draft.reflections.filter((r) => r.tag || r.event.trim()).length + Object.values(draft.precepts).filter((v) => v === 'notice').length;
     return { merit, aware };
   }, [draft]);
@@ -191,13 +191,28 @@ function JournalForm({ date, setDate, incoming }) {
 
       {template === 'devoted' && (
         <>
-          <Block title="早晚課與誦經" accent="dai">
+          <Block title="早晚課、誦經與持咒" accent="dai">
             <div className="flex flex-wrap gap-2">
               {RITUALS.map((r) => (
                 <button key={r.key} className={`chip !px-4 !py-2 !text-sm ${draft.rituals[r.key] ? 'chip-on' : 'text-mute'}`} onClick={() => set({ rituals: { ...draft.rituals, [r.key]: !draft.rituals[r.key] } })}>
                   {draft.rituals[r.key] && <Check size={14} className="icon" />} {r.label}
                 </button>
               ))}
+            </div>
+            <div className="mt-4 border-t hairline pt-4">
+              <div className="flex items-center justify-between">
+                <div>
+                  <div className="text-sm">持咒／念佛計數</div>
+                  <div className="text-xs text-mute">一串念珠為 108 遍</div>
+                </div>
+                <div className="num font-serif text-3xl text-accent">{draft.recitation || 0}</div>
+              </div>
+              <div className="mt-3 flex gap-2">
+                <button className="btn-ghost flex-1" onClick={() => set({ recitation: Math.max(0, (draft.recitation || 0) - 1) })}>−1</button>
+                <button className="btn-ghost flex-1" onClick={() => set({ recitation: (draft.recitation || 0) + 1 })}>+1</button>
+                <button className="btn-ghost flex-1" onClick={() => set({ recitation: (draft.recitation || 0) + 21 })}>+21</button>
+                <button className="btn-primary flex-1" onClick={() => set({ recitation: (draft.recitation || 0) + 108 })}>+108</button>
+              </div>
             </div>
           </Block>
           <Block title="五戒自省" hint="溫和地回顧，沒有對錯，只有覺察" accent="tan">
@@ -346,11 +361,12 @@ function DayDetail({ date, onClose, onEdit }) {
               ))}
             </div>
           )}
-          {e && (Object.values(e.rituals || {}).some(Boolean) || Object.keys(e.precepts || {}).length > 0) && (
+          {e && (Object.values(e.rituals || {}).some(Boolean) || e.recitation > 0 || Object.keys(e.precepts || {}).length > 0) && (
             <div>
               <div className="eyebrow mb-1.5">精進紀錄</div>
               <div className="flex flex-wrap gap-1.5">
                 {RITUALS.filter((r) => e.rituals?.[r.key]).map((r) => <span key={r.key} className="chip chip-on">{r.label}</span>)}
+                {e.recitation > 0 && <span className="chip chip-on num">持咒 {e.recitation} 遍</span>}
                 {Object.entries(e.precepts || {}).filter(([, v]) => v).map(([i, v]) => (
                   <span key={i} className={`chip ${v === 'good' ? 'chip-on' : 'text-mute'}`}>{PRECEPTS[i]} · {v === 'good' ? '守持良好' : '可以留意'}</span>
                 ))}

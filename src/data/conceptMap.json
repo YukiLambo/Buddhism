@@ -9,18 +9,36 @@
         "title": "四聖諦",
         "summary": "佛陀初轉法輪的核心：苦（生命有不圓滿）、集（苦有原因，主要是渴愛與執取）、滅（苦可以止息）、道（有方法可以止息苦）。它像一位醫生的診斷：症狀、病因、痊癒的可能、處方。",
         "dailyUse": "下次心裡不舒服時，試著依序問：我正經歷什麼苦？它從哪個想要或抗拒而來？放下一點會怎樣？我現在能做的一小步是什麼？",
-        "relatedVerse": { "scriptureId": "heart-sutra", "sectionIndex": 4, "quote": "無苦集滅道，無智亦無得。" },
-        "articleTags": ["情緒管理"],
-        "sources": ["guide-buddhist-counseling", "buddhist-psychotherapy-jeon"]
+        "relatedVerse": {
+          "scriptureId": "heart-sutra",
+          "sectionIndex": 4,
+          "quote": "無苦集滅道，無智亦無得。"
+        },
+        "articleTags": [
+          "情緒管理"
+        ],
+        "sources": [
+          "guide-buddhist-counseling",
+          "buddhist-psychotherapy-jeon"
+        ]
       },
       {
         "id": "eightfold-path",
         "title": "八正道",
         "summary": "止息苦的具體道路：正見、正思惟、正語、正業、正命、正精進、正念、正定。可歸納為戒（言行）、定（專注）、慧（理解）三學，彼此支持，循環上升。",
         "dailyUse": "每週挑一支來練習，例如本週練「正語」：說話前先問，這句話是真實的嗎？有益的嗎？是適當的時機嗎？",
-        "relatedVerse": { "scriptureId": "heart-sutra", "sectionIndex": 4, "quote": "無苦集滅道" },
-        "articleTags": ["專注", "關係"],
-        "sources": ["introducing-mindfulness"]
+        "relatedVerse": {
+          "scriptureId": "heart-sutra",
+          "sectionIndex": 4,
+          "quote": "無苦集滅道"
+        },
+        "articleTags": [
+          "專注",
+          "關係"
+        ],
+        "sources": [
+          "introducing-mindfulness"
+        ]
       },
       {
         "id": "five-precepts",
@@ -28,8 +46,12 @@
         "summary": "不殺生、不偷盜、不邪淫、不妄語、不飲酒（不服用使人迷亂之物）。五戒不是外加的束縛，而是保護自己與他人的「安全網」，讓心能安穩地向內觀照。",
         "dailyUse": "在日記的「居士精進版」中，每晚花一分鐘以溫和的態度回顧五戒，記下守持良好之處，也記下可以留意的地方。",
         "relatedVerse": null,
-        "articleTags": ["關係"],
-        "sources": ["guide-buddhist-counseling"]
+        "articleTags": [
+          "關係"
+        ],
+        "sources": [
+          "guide-buddhist-counseling"
+        ]
       }
     ]
   },
@@ -43,27 +65,53 @@
         "title": "五蘊",
         "summary": "佛法把「我」拆解為五個持續流動的過程：色（身體）、受（感受）、想（認知）、行（意志與習氣）、識（覺知）。當我們能分辨「這只是一個感受」、「這只是一個念頭」，就不再被它整個捲走。",
         "dailyUse": "情緒來時，試著逐一標記：身體哪裡緊？感受是苦是樂？腦中冒出什麼故事？想做什麼反應？",
-        "relatedVerse": { "scriptureId": "heart-sutra", "sectionIndex": 0, "quote": "照見五蘊皆空，度一切苦厄。" },
-        "articleTags": ["情緒管理", "專注"],
-        "sources": ["buddhist-psychotherapy-jeon", "introducing-mindfulness"]
+        "relatedVerse": {
+          "scriptureId": "heart-sutra",
+          "sectionIndex": 0,
+          "quote": "照見五蘊皆空，度一切苦厄。"
+        },
+        "articleTags": [
+          "情緒管理",
+          "專注"
+        ],
+        "sources": [
+          "buddhist-psychotherapy-jeon",
+          "introducing-mindfulness"
+        ]
       },
       {
         "id": "three-marks",
         "title": "三法印",
         "summary": "諸行無常、諸法無我、涅槃寂靜。一切因緣所成之物都在變化；其中找不到一個恆常主宰的「我」；明白這兩點而放下執取，便是寂靜。",
         "dailyUse": "遇到失落或變動時，輕聲對自己說：「這也是無常的一部分。」允許悲傷，也允許它流過。",
-        "relatedVerse": { "scriptureId": "heart-sutra", "sectionIndex": 2, "quote": "不生不滅，不垢不淨，不增不減。" },
-        "articleTags": ["無常"],
-        "sources": ["buddhist-psychotherapy-iabu"]
+        "relatedVerse": {
+          "scriptureId": "heart-sutra",
+          "sectionIndex": 2,
+          "quote": "不生不滅，不垢不淨，不增不減。"
+        },
+        "articleTags": [
+          "無常"
+        ],
+        "sources": [
+          "buddhist-psychotherapy-iabu"
+        ]
       },
       {
         "id": "dependent-origination",
         "title": "十二因緣",
         "summary": "從無明到老死的十二個環節，說明苦如何一環扣一環地生起。其中「受→愛」是最關鍵的轉折點：感受生起時若能覺察，便不必自動滑向渴愛與執取。",
         "dailyUse": "練習在「感受」與「反應」之間留一個呼吸的空隙。這個空隙，就是自由的入口。",
-        "relatedVerse": { "scriptureId": "heart-sutra", "sectionIndex": 4, "quote": "無無明，亦無無明盡，乃至無老死，亦無老死盡。" },
-        "articleTags": ["情緒管理"],
-        "sources": ["guide-buddhist-counseling"]
+        "relatedVerse": {
+          "scriptureId": "heart-sutra",
+          "sectionIndex": 4,
+          "quote": "無無明，亦無無明盡，乃至無老死，亦無老死盡。"
+        },
+        "articleTags": [
+          "情緒管理"
+        ],
+        "sources": [
+          "guide-buddhist-counseling"
+        ]
       },
       {
         "id": "four-foundations",
@@ -71,8 +119,12 @@
         "summary": "正念修習的四個所緣：身（呼吸與姿勢）、受（苦樂感受）、心（心的狀態，如有貪無貪）、法（各種身心法則）。是從早期佛教延續至今的覺察訓練地圖。",
         "dailyUse": "每天選一個時刻（如刷牙、走路），把注意力完整放在身體的感覺上一分鐘。",
         "relatedVerse": null,
-        "articleTags": ["專注"],
-        "sources": ["introducing-mindfulness"]
+        "articleTags": [
+          "專注"
+        ],
+        "sources": [
+          "introducing-mindfulness"
+        ]
       }
     ]
   },
@@ -86,9 +138,18 @@
         "title": "緣起性空",
         "summary": "因為一切都依條件而生（緣起），所以沒有獨立不變的本質（性空）；因為性空，萬物才能變化與轉化。空不是虛無，而是無限的可能性。這是《心經》與般若經典的核心。",
         "dailyUse": "當你覺得某人「就是這樣的人」、某事「永遠不會變」時，想一想：造成這個狀態的條件有哪些？哪一個條件是我可以改變的？",
-        "relatedVerse": { "scriptureId": "heart-sutra", "sectionIndex": 1, "quote": "色即是空，空即是色。" },
-        "articleTags": ["無常", "自我慈悲"],
-        "sources": ["heart-sutra"]
+        "relatedVerse": {
+          "scriptureId": "heart-sutra",
+          "sectionIndex": 1,
+          "quote": "色即是空，空即是色。"
+        },
+        "articleTags": [
+          "無常",
+          "自我慈悲"
+        ],
+        "sources": [
+          "heart-sutra"
+        ]
       },
       {
         "id": "consciousness-only",
@@ -96,8 +157,14 @@
         "summary": "《解深密經》開啟的唯識學認為，我們所經驗的世界都經過心識的建構；阿賴耶識如同倉庫，保存每一次經驗熏成的種子。今天的每一念，都在播種明天的心境。",
         "dailyUse": "把日記當作「種子紀錄」：今天種下了哪些善的種子？哪些習氣種子被看見了？看見本身，就已經開始轉化。",
         "relatedVerse": null,
-        "articleTags": ["情緒管理", "自我慈悲"],
-        "sources": ["samdhinirmocana-lecture", "lankavatara-intro"]
+        "articleTags": [
+          "情緒管理",
+          "自我慈悲"
+        ],
+        "sources": [
+          "samdhinirmocana-lecture",
+          "lankavatara-intro"
+        ]
       },
       {
         "id": "buddha-nature",
@@ -105,8 +172,15 @@
         "summary": "大乘經典說一切眾生本具佛性，如被塵垢遮蓋的明鏡。《楞嚴經》以「狂性自歇，歇即菩提」指出：覺悟不是向外求來，而是當妄心歇下時本具覺性自然顯現。",
         "dailyUse": "情緒最混亂時，不急著解決，先「歇一歇」：停下來，呼吸三次，讓心像混濁的水靜置後自然澄清。",
         "relatedVerse": null,
-        "articleTags": ["自我慈悲", "專注"],
-        "sources": ["shurangama-overview", "shurangama-lecture", "shurangama-samadhi-paper"]
+        "articleTags": [
+          "自我慈悲",
+          "專注"
+        ],
+        "sources": [
+          "shurangama-overview",
+          "shurangama-lecture",
+          "shurangama-samadhi-paper"
+        ]
       },
       {
         "id": "pure-land",
@@ -114,8 +188,32 @@
         "summary": "念佛法門以持念阿彌陀佛名號為主，攝心專一，發願往生清淨佛土。對現代人而言，念佛也是一種溫和的專注練習：以佛號安住散亂的心，並培養對覺悟的信心與願力。",
         "dailyUse": "通勤或睡前，以自然的呼吸節奏默念佛號十聲（十念法），每一聲都清清楚楚。",
         "relatedVerse": null,
-        "articleTags": ["念佛", "專注"],
-        "sources": ["nianfo-deep-entry", "amitabha-practice"]
+        "articleTags": [
+          "念佛",
+          "專注"
+        ],
+        "sources": [
+          "nianfo-deep-entry",
+          "amitabha-practice"
+        ]
+      },
+      {
+        "id": "vajrayana",
+        "title": "金剛乘與本尊修持",
+        "summary": "藏傳佛教的金剛乘以菩提心與空性見為基礎，透過觀想本尊、持誦心咒與儀軌，把「覺悟的特質」轉化為修行者自身的體驗。本尊並非外在的神祇，而是慈悲、智慧、力量等覺性特質的象徵；寂靜尊與忿怒尊（如大威德）只是同一覺性的不同表現。",
+        "dailyUse": "未得灌頂前，可以先從共通的基礎做起：皈依、發菩提心、四無量心與迴向。這些也是每一部儀軌的開頭與結尾，任何人都能修。",
+        "relatedVerse": null,
+        "articleTags": [
+          "專注"
+        ],
+        "sources": [
+          "sixteen-drops",
+          "four-assemblies-mantra",
+          "yamantaka-mantra",
+          "manjushri-nama",
+          "lamrim-ritual"
+        ],
+        "note": "本尊觀修與密咒的正式修持，傳統上需要具格上師的灌頂、口傳與指導。"
       }
     ]
   }

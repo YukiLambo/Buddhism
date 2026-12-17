@@ -50,11 +50,12 @@ export async function readTextFile(file) {
   return text.replace(/\r\n?/g, '\n');
 }
 
-export async function addDoc({ name, text, note = '' }) {
+export async function addDoc({ name, text, note = '', libraryId = null }) {
   const doc = {
     id: `doc_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
     name: name.replace(/\.txt$/i, ''),
     note,
+    libraryId,
     size: text.length,
     text,
     addedAt: new Date().toISOString(),
