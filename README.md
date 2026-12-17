@@ -17,7 +17,7 @@ npm run preview   # 預覽建置結果
 ## 部署
 
 - **Vercel**：匯入此儲存庫即可（`vercel.json` 已設定 `npm run build` → `dist`）。
-- **GitHub Pages**：`vite.config.js` 使用 `base: './'`，`dist/` 可直接部署於任何子路徑。
+- **GitHub Pages**（已啟用）：https://yukilambo.github.io/buddhism/ 。每次推送到 `main`，`.github/workflows/deploy.yml` 會自動建置並發佈到 `gh-pages` 分支。`vite.config.js` 使用 `base: './'`，可部署於任何子路徑。
 
 ## 功能
 
